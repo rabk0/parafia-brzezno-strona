@@ -1,0 +1,1 @@
+export const AKTUALNOSCI_PAGE_RESULTS_AMOUNT = 6;
