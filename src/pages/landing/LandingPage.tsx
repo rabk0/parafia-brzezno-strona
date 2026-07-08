@@ -6,7 +6,6 @@ import { IoMdCalendar } from 'react-icons/io';
 import ArtykulyLandingPage from './ArtykulyLandingPage';
 import H2WithDescription from '../../ui/H2WithDescription';
 
-
 function LandingPage() {
   function scrollToSection(sectionId: string) {
     const rect = document.querySelector(sectionId)!.getBoundingClientRect();
@@ -239,7 +238,7 @@ function LandingPage() {
                     <p className="text-xl font-medium sm:text-2xl">
                       Niedziela i święta:
                     </p>
-                    <p>8:00 — 12:00 — 18:00</p>
+                    <p>8:00 — 11:00 — 18:00</p>
                   </div>
 
                   <div className="space-y-1">
@@ -265,6 +264,24 @@ function LandingPage() {
                 <div className="flex flex-col gap-y-4 md:gap-y-6">
                   <div className="space-y-1">
                     <p className="text-xl font-medium sm:text-2xl">
+                      Głodno{' '}
+                      <span className="italic text-slate-600">
+                        (niedziela):
+                      </span>
+                    </p>
+                    <p>9:00</p>
+                  </div>
+
+                  <div className="space-y-1">
+                    <p className="text-xl font-medium sm:text-2xl">
+                      Szczepidło{' '}
+                      <span className="italic text-slate-600">
+                        (niedziela):
+                      </span>
+                    </p>
+                    <p>10:00</p>
+                  </div>
+                  {/* <p className="text-xl font-medium sm:text-2xl">
                       Niedziela i święta:
                     </p>
                     <p>10:00</p>
@@ -275,7 +292,7 @@ function LandingPage() {
                       Dni powszednie:
                     </p>
                     <p className="italic text-slate-600">Brak mszy</p>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
