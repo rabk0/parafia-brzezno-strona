@@ -3,7 +3,7 @@ import H2 from '../../ui/H2';
 import SubpageContainer from '../../ui/SubpageContainer';
 
 const nabozenstwaBrzezno: Nabozenstwo[] = [
-  { dni: 'Niedziela i święta', godziny: '8:00 — 11:00 — 18:00' },
+  { dni: 'Niedziela i święta', godziny: '8:00 — 10:00 — 12:00 — 18:00' },
   { dni: 'Dni powszednie', godziny: '7:00 — 18:00' },
 ];
 
@@ -40,7 +40,7 @@ function Nabozenstwa() {
             <div className="flex flex-col items-center gap-1" key={nab.dni}>
               <h4 className="text-2xl font-medium">{nab.dni}:</h4>
               {/* <p className="text-xl first-of-type:mb-2">{nab.godziny}</p> */}
-              <p className="text-xl first-of-type:mb-2">10:00</p>
+              <p className="text-xl first-of-type:mb-2">11:00</p>
             </div>
           ))}
         </div>
